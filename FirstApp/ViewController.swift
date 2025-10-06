@@ -22,6 +22,8 @@ class ViewController: UIViewController {
     
     @IBAction func changeClicked(_ sender: Any) {
         bureactImage.image = UIImage(named:"Ksk2")
+        
+        print("test test")
     }
     
 
